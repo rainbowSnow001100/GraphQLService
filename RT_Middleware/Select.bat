@@ -1,0 +1,1 @@
+python .\Select\Select.py -f .\Select\rtc.conf
